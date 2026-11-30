@@ -1,0 +1,15 @@
+{
+    "name": "developer-rob/casing-test",
+    "autoload": {
+        "psr-4": {
+            "DeveloperRob\\CasingTest\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Robert Michael Humphries",
+            "email": "contact@developer-rob.co.uk"
+        }
+    ],
+    "require": {}
+}
